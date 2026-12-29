@@ -1,0 +1,10 @@
+date,description,reference,amount
+2026-12-02,Receipt - ABC Traders,UTR1001,250000
+2026-12-03,Payment - XYZ Supplies,UTR1002,-120000
+2026-12-05,Salary Dec,UTR1003,-480000
+2026-12-09,Receipt - PQR Retail,UTR1004,175500
+2026-12-10,Rent,UTR1005,-85000
+2026-12-18,Payment - LMN Logistics,UTR1006,-64200
+2026-12-20,Receipt - ABC Traders,UTR1007,98000
+2026-12-29,Cheque issued - office supplies,CHQ301,-15750
+2026-12-30,Receipt - DEF Enterprises,CHQ302,60000

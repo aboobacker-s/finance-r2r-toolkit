@@ -1,0 +1,11 @@
+date,description,reference,amount
+2026-12-02,Customer receipt - ABC Traders,UTR1001,250000
+2026-12-03,Vendor payment - XYZ Supplies,UTR1002,-120000
+2026-12-05,Salary payment Dec,UTR1003,-480000
+2026-12-08,Customer receipt - PQR Retail,UTR1004,175500
+2026-12-10,Rent payment,UTR1005,-85000
+2026-12-12,Bank charges,,-1180
+2026-12-15,Interest credited,,4320
+2026-12-18,Vendor payment - LMN Logistics,UTR1006,-64200
+2026-12-20,Customer receipt - ABC Traders,UTR1007,98000
+2026-12-28,Direct debit - electricity board,DD2001,-45000
